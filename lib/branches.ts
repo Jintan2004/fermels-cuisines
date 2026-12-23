@@ -42,6 +42,12 @@ export const branches: Branch[] = [
     mapsLabel: 'View Batasan on Google Maps',
     mapsUrl: mapsSearch("Fermel's Cuisine Batasan"),
     note: 'Directions and current hours are on Google Maps.',
+    photo: {
+      src: '/images/branch/batasan-branch.webp',
+      alt: "The Fermel's Cuisine Batasan branch",
+      width: 720,
+      height: 960,
+    },
   },
   {
     slug: 'visayas-avenue',
@@ -49,6 +55,12 @@ export const branches: Branch[] = [
     mapsLabel: 'View Visayas Avenue on Google Maps',
     mapsUrl: mapsSearch("Fermel's Cuisine Visayas Avenue"),
     note: 'Directions and current hours are on Google Maps.',
+    photo: {
+      src: '/images/branch/visayas-avenue-branch.webp',
+      alt: "The Fermel's Cuisine Visayas Avenue branch",
+      width: 800,
+      height: 1422,
+    },
   },
   {
     slug: 'camarin',
@@ -56,6 +68,12 @@ export const branches: Branch[] = [
     mapsLabel: 'View Camarin on Google Maps',
     mapsUrl: mapsSearch("Fermel's Cuisine Camarin, Caloocan"),
     note: 'Directions and current hours are on Google Maps.',
+    photo: {
+      src: '/images/branch/camarin-branch.webp',
+      alt: "The Fermel's Cuisine Camarin branch",
+      width: 960,
+      height: 778,
+    },
   },
 ]
 

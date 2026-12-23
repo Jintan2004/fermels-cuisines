@@ -40,9 +40,9 @@ Filipino comfort food for sharing and gatherings: family-style classics (Crispy 
 
 ## Open decisions
 
-- Canonical contact details (phone numbers, Facebook page, exact address, opening hours) for each branch. Only Commonwealth has any asset evidence, and phone numbers conflict between the main menu poster, the Love Blend poster, and the branch photo overlay.
+- Canonical contact details (phone numbers, Facebook page, exact address, opening hours) for each branch. Only Commonwealth has address evidence, and phone numbers conflict between the main menu poster, the Love Blend poster, and the branch photo overlay.
 - A verified, dated price list for menu items and packages — the posters have no date and may be outdated.
-- Photos and details for the Batasan, Visayas Avenue, and Camarin branches (none on hand).
+- Details (address, hours, phone) for the Batasan, Visayas Avenue, and Camarin branches (client supplied their branch photos on 2026-12-23: `loc/Lb-tE-S-.jpg`, `loc/mZ1rwdFj.jpg`, `loc/BTgtOuyB.jpg`).
 - Clean, un-badged originals of the Commonwealth branch photos (current files have a burned-in "Commonwealth Ave. Branch" badge; the client accepted using them as-is unless originals are supplied).
 - Dish-to-photo mapping for the 55 dish photos (filenames are raw Facebook exports and do not name the dishes).
 - Whether customer reviews/testimonials exist and may be published (none on hand; the current "reviews" section contains no actual reviews).
@@ -57,14 +57,14 @@ Filipino comfort food for sharing and gatherings: family-style classics (Crispy 
 
 ## Evidence on Hand
 
-- Asset pack at `C:\Users\clare\Downloads\Fermels\Fermels\Asset\Images\` (87 files, 21.8 MB):
+- Asset pack at `C:\Users\clare\Downloads\Fermels\Fermels\Asset\Images\` (90 files, 22.1 MB):
   - `logo\` — 2 files: `Fermels_Cuisine.jpg` (2048×1072 wordmark) and `Fermels_cuisine_logo.jpg` (2048×2047 badge).
-  - `loc\` — 17 files: 11 real Commonwealth branch photos (square, with burned-in branch badge: storefront, interior, al-fresco, night sign, group photo); 6 SOLVVE-watermarked 1920×1080 concept renders (not approved).
+  - `loc\` — 20 files: 11 real Commonwealth branch photos (square, with burned-in branch badge: storefront, interior, al-fresco, night sign, group photo); 3 client-supplied branch photos added 2026-12-23 (`Lb-tE-S-.jpg` = Batasan 720×960, `mZ1rwdFj.jpg` = Visayas Avenue 1152×2048, `BTgtOuyB.jpg` = Camarin 960×778 landscape; no badge); 6 SOLVVE-watermarked 1920×1080 concept renders (not approved).
   - `Menu\` — `Menu_p1.jpg`–`Menu_p7.jpg` (1448×2048): Our Specialty / Appetizer / Soups; Beef / Pork / Chicken / Squid / Fish / Shrimp / Other Seafood; Vegetables / Silog Meals / Meals with Rice / Platter Rice / Bento Combo Meals; Special Pancit / Pancit Palabok / Bilao Fiesta; Packages 1–2, Packages 3–4, Package 5 + Tantan's Pulutan Package. `FB_IMG_1797218858523.jpg` and `FB_IMG_1797218860358.jpg`: Love Blend Series shakes.
   - `Menu\items\` — 59 files: 55 clean dish photos (no text) plus 4 branded promo posters (Imelda's Platter, Fernando's Platter, Crispy Pata and Dinuguan, Fried Chicken).
 - Menu figures transcribed from posters (verify before publishing): Packages 1–5 at ₱1,269 / ₱1,799 / ₱2,999 / ₱3,149 / ₱4,999; Tantan's Pulutan Package ₱1,699; Silog meals ₱120; Bento combos ₱200; shakes ₱130–180; Crispy Pata ₱750; Kare-Kare ₱450; promo platters ₱2,199 / ₱2,899.
 - Current site imagery: `public/fermels-dining.png`, `public/fermels-food.png`, `public/fermels-celebration.png` — generic generated atmosphere images, labelled illustrative, not real branch or dish photos. Placeholder favicons/apple icon also present.
-- Absences not to fabricate: branch photos, addresses, hours, and phone numbers for Batasan, Visayas Ave., and Camarin; verified current prices; customer testimonials/reviews; staff names; exact opening hours; delivery/ordering availability.
+- Absences not to fabricate: addresses, hours, and phone numbers for Batasan, Visayas Ave., and Camarin; verified current prices; customer testimonials/reviews; staff names; exact opening hours; delivery/ordering availability.
 
 ## Product Principles
 

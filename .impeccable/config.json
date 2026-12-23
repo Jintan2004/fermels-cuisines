@@ -1,0 +1,183 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font-size",
+        "value": "11px",
+        "createdAt": "2026-12-22T07:59:09.992Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "clamp(26px, 2.6vw, 34px)",
+        "createdAt": "2026-12-22T07:59:10.101Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "clamp(24px, 2.4vw, 30px)",
+        "createdAt": "2026-12-22T07:59:10.208Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "21px",
+        "createdAt": "2026-12-22T07:59:10.316Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "clamp(38px, 4.4vw, 56px)",
+        "createdAt": "2026-12-22T07:59:10.427Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "34px",
+        "createdAt": "2026-12-22T07:59:10.538Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "clamp(28px, 3vw, 38px)",
+        "createdAt": "2026-12-22T07:59:10.654Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "clamp(38px, 4.8vw, 60px)",
+        "createdAt": "2026-12-22T07:59:10.767Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "clamp(32px, 3.4vw, 44px)",
+        "createdAt": "2026-12-22T07:59:10.874Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "27px",
+        "createdAt": "2026-12-22T07:59:10.985Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "clamp(44px, 6vw, 74px)",
+        "createdAt": "2026-12-22T07:59:11.093Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "26px",
+        "createdAt": "2026-12-22T07:59:11.202Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "clamp(46px, 13vw, 64px)",
+        "createdAt": "2026-12-22T07:59:11.307Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "clamp(36px, 9.6vw, 46px)",
+        "createdAt": "2026-12-22T07:59:11.419Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "clamp(40px, 11vw, 52px)",
+        "createdAt": "2026-12-22T07:59:11.523Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "22px",
+        "createdAt": "2026-12-22T07:59:11.630Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "31px",
+        "createdAt": "2026-12-22T07:59:11.740Z"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "rgba(9, 26, 20, 0.4)",
+        "createdAt": "2026-12-22T07:59:11.849Z"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "rgba(9, 25, 19, 0.45)",
+        "createdAt": "2026-12-22T07:59:11.961Z"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "rgba(9, 26, 20, 0.12)",
+        "createdAt": "2026-12-22T07:59:12.071Z"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "rgba(8, 23, 17, 0.84)",
+        "createdAt": "2026-12-22T07:59:12.181Z"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "rgba(0, 0, 0, 0.5)",
+        "createdAt": "2026-12-22T07:59:12.290Z"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "rgba(0, 0, 0, 0.36)",
+        "createdAt": "2026-12-22T07:59:12.397Z"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "rgba(9, 25, 19, 0.2)",
+        "createdAt": "2026-12-22T07:59:12.501Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "24px",
+        "createdAt": "2026-12-22T07:59:27.858Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "56px",
+        "createdAt": "2026-12-22T07:59:27.968Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "28px",
+        "createdAt": "2026-12-22T07:59:28.073Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "60px",
+        "createdAt": "2026-12-22T07:59:28.178Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "32px",
+        "createdAt": "2026-12-22T07:59:28.283Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "44px",
+        "createdAt": "2026-12-22T07:59:28.388Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "74px",
+        "createdAt": "2026-12-22T07:59:28.492Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "46px",
+        "createdAt": "2026-12-22T07:59:28.594Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "36px",
+        "createdAt": "2026-12-22T07:59:28.696Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "52px",
+        "createdAt": "2026-12-22T07:59:28.802Z"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "40px",
+        "createdAt": "2026-12-22T07:59:43.046Z"
+      }
+    ]
+  }
+}

@@ -4,6 +4,8 @@ Source: C:\\Users\\clare\\Downloads\\Fermels\\Fermels\\Asset\\Images (87 files).
 Only approved assets are processed here:
   - green wordmark + two-faces badge (brand)
   - real Commonwealth Ave. branch photos (loc indices 07-17)
+  - real Batasan, Visayas Avenue and Camarin branch photos (loc/Lb-tE-S-.jpg,
+    loc/mZ1rwdFj.jpg, loc/BTgtOuyB.jpg; supplied by the client 2026-12-23)
   - the 9 menu posters (Menu_p1-p7 + 2 Love Blend shakes posters)
   - 6 clean dish photos used as unlabelled "from the table" atmosphere shots
 Not processed (not approved / not needed): SOLVVE concept renders (loc 01-06),
@@ -157,6 +159,26 @@ def build_branch() -> None:
         print("branch", name, im.size)
 
 
+# Real branch photos supplied by the client on 2026-12-23 (Batasan, Visayas Avenue, Camarin).
+# No burned-in badge on these, so no crop; the card plate (4:5, object-fit: cover) handles framing.
+BRANCH_OTHER = {
+    # output name: (source file in loc/, max width)
+    "batasan-branch": ("Lb-tE-S-.jpg", 720),
+    "visayas-avenue-branch": ("mZ1rwdFj.jpg", 800),
+    "camarin-branch": ("BTgtOuyB.jpg", 960),  # landscape 960x778, kept at native size
+}
+
+
+def build_branch_other() -> None:
+    dest = ensure(OUT / "branch")
+    for name, (fname, width) in BRANCH_OTHER.items():
+        im = Image.open(SRC / "loc" / fname).convert("RGB")
+        if im.width > width:
+            im = im.resize((width, round(im.height * width / im.width)), Image.Resampling.LANCZOS)
+        im.save(dest / f"{name}.webp", "WEBP", quality=80, method=6)
+        print("branch", name, im.size)
+
+
 # ----------------------------------------------------------------- table ----
 DISH_FILES = {
     13: "from-table-1",  # fish soup in clay pot
@@ -206,6 +228,7 @@ if __name__ == "__main__":
     build_wordmark()
     build_badge()
     build_branch()
+    build_branch_other()
     build_table()
     build_menu()
     print("done")

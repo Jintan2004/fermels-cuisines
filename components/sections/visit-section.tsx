@@ -47,7 +47,21 @@ export default function VisitSection({ headingTag = 'h2' }: { headingTag?: 'h1' 
 
       <div className="branch-row">
         {otherBranches.map((branch) => (
-          <article className="branch-item" key={branch.slug}>
+          <article
+            className={branch.photo ? 'branch-item' : 'branch-item branch-item-text'}
+            key={branch.slug}
+          >
+            {branch.photo && (
+              <div className="branch-item-photo">
+                <Image
+                  src={branch.photo.src}
+                  alt={branch.photo.alt}
+                  width={branch.photo.width}
+                  height={branch.photo.height}
+                  sizes="(max-width: 760px) 86vw, (max-width: 1120px) 300px, 363px"
+                />
+              </div>
+            )}
             <BranchHeading>{branch.name}</BranchHeading>
             <p>{branch.note}</p>
             <a href={branch.mapsUrl} target="_blank" rel="noreferrer">

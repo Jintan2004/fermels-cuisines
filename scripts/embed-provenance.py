@@ -94,6 +94,21 @@ ASSETS: dict[str, str] = {
         "loc/FB_IMG_1797218874280.jpg (L17). Top 17% badge cropped, resized to 760x631, "
         "WebP q80 by scripts/prepare-assets.py build_branch()."
     ),
+    "images/branch/batasan-branch.webp": (
+        "Origin: real Fermel's Cuisine Batasan branch photo, asset pack loc/Lb-tE-S-.jpg, "
+        "supplied by the client on 2026-12-23. Kept at native 720x960, WebP q80 by "
+        "scripts/prepare-assets.py build_branch_other()."
+    ),
+    "images/branch/visayas-avenue-branch.webp": (
+        "Origin: real Fermel's Cuisine Visayas Avenue branch photo, asset pack loc/mZ1rwdFj.jpg, "
+        "supplied by the client on 2026-12-23. Resized to 800x1422, WebP q80 by "
+        "scripts/prepare-assets.py build_branch_other()."
+    ),
+    "images/branch/camarin-branch.webp": (
+        "Origin: real Fermel's Cuisine Camarin branch photo, asset pack loc/BTgtOuyB.jpg, "
+        "supplied by the client on 2026-12-23. Kept at native 960x778 (landscape), WebP q80 by "
+        "scripts/prepare-assets.py build_branch_other()."
+    ),
     # ---- unlabelled dish photos (illustrative) ---------------------------
     "images/table/from-table-1.webp": (
         "Origin: real Fermel's Cuisine dish photo, asset pack Menu/items/FB_IMG_1797218714349.jpg "

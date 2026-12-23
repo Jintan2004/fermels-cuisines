@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T08:30:17Z",
+  "title": "Fermel's Cuisine",
+  "description": "Filipino comfort food for sharing — a deep forest-green room with a warm ivory paper menu at its centre.",
+  "extensions": {
+    "fonts": "Self-hosted variable WOFF2 in /fonts/: Petrona (400-700, normal + italic, latin + latin-ext) for display; Hanken Grotesk (400-700, latin + latin-ext) for body. Declared via @font-face in app/globals.css; Georgia/Arial only as fallbacks.",
+    "colorMeta": {
+      "forest": {
+        "hex": "#19392f",
+        "tonalRamp": [
+          "#00110b",
+          "#102f26",
+          "#35554a",
+          "#5b7d71",
+          "#85a79b",
+          "#abcdc0",
+          "#cae5db",
+          "#d8f7eb"
+        ],
+        "usage": "Primary brand ground: hero base, menu section, signature package slip, dialog panel.",
+        "contrast": "ivory on forest 11.55:1; on-dark-soft on forest 8.34:1; gold-bright on forest 6.93:1"
+      },
+      "forest-deep": {
+        "hex": "#132b22",
+        "tonalRamp": [
+          "#01110b",
+          "#172e25",
+          "#3a5349",
+          "#617b70",
+          "#8aa69a",
+          "#b1cbc0",
+          "#cee4da",
+          "#ddf5ea"
+        ],
+        "usage": "Darker pocket: al-fresco experience split, closing invitation; ink on gold buttons.",
+        "contrast": "on-dark on forest-deep 12.4:1; forest-deep ink on gold 5.2:1 (buttons); gold-bright on forest-deep 8.27:1"
+      },
+      "forest-night": {
+        "hex": "#0f221b",
+        "tonalRamp": [
+          "#03110b",
+          "#1b2d26",
+          "#3e524a",
+          "#657a71",
+          "#8ea49b",
+          "#b4cac1",
+          "#d1e3db",
+          "#e0f4eb"
+        ],
+        "usage": "Deepest pocket: footer, zoomed-poster stage, dialog backdrop base.",
+        "contrast": "on-dark-faint on forest-night 8.9:1; gold-bright on forest-night 9.13:1"
+      },
+      "forest-soft": {
+        "hex": "#45614f",
+        "tonalRamp": [
+          "#011207",
+          "#152f20",
+          "#395443",
+          "#607d6a",
+          "#89a793",
+          "#afcdb9",
+          "#cde5d5",
+          "#dbf7e4"
+        ],
+        "usage": "Secondary copy on ivory, cream and sage; resting desktop nav links.",
+        "contrast": "6.26:1 on ivory; 5.71:1 on cream; 5.16:1 on sage"
+      },
+      "brand-green": {
+        "hex": "#07693a",
+        "tonalRamp": [
+          "#001206",
+          "#003219",
+          "#045d32",
+          "#338756",
+          "#61b37f",
+          "#8bd9a5",
+          "#b2efc6",
+          "#c6ffd8"
+        ],
+        "usage": "Wordmark green; focus rings on light grounds; active tab underline; hover fill; Freebie chip.",
+        "contrast": "cream-warm on brand-green 6.23:1 (Freebie chip); as focus ring on ivory ~5.4:1"
+      },
+      "ivory": {
+        "hex": "#f8f5ec",
+        "tonalRamp": [
+          "#0f0d08",
+          "#2b2922",
+          "#4f4d46",
+          "#77746c",
+          "#a19e96",
+          "#c7c4bc",
+          "#e0ded7",
+          "#f1eee7"
+        ],
+        "usage": "The paper: page background, menu card, package slips, feast card, visit section.",
+        "contrast": "forest on ivory 11.55:1; forest-soft 6.26:1; gold-ink 5.44:1"
+      },
+      "cream": {
+        "hex": "#f3ead8",
+        "tonalRamp": [
+          "#120c04",
+          "#2f281a",
+          "#544c3d",
+          "#7c7464",
+          "#a69d8d",
+          "#cbc3b3",
+          "#e4ddd0",
+          "#f5eede"
+        ],
+        "usage": "Celebrations field and the featured Commonwealth branch card.",
+        "contrast": "forest-soft on cream 5.71:1; gold-ink on cream 4.96:1"
+      },
+      "cream-warm": {
+        "hex": "#fbe5cd",
+        "tonalRamp": [
+          "#160a00",
+          "#352513",
+          "#5b4935",
+          "#84715b",
+          "#af9b84",
+          "#d5c0aa",
+          "#ebdbc9",
+          "#feebd7"
+        ],
+        "usage": "Badge interior tone; text colour on the green Freebie chip.",
+        "contrast": "cream-warm on brand-green 6.23:1"
+      },
+      "sage": {
+        "hex": "#dce2d3",
+        "tonalRamp": [
+          "#0c0f07",
+          "#272b20",
+          "#4a4f43",
+          "#727769",
+          "#9ba193",
+          "#c1c7b9",
+          "#dbe0d5",
+          "#ecf1e4"
+        ],
+        "usage": "Ground of the 'From the dining room' photo rail.",
+        "contrast": "forest-soft on sage 5.16:1; brand-green focus ring ~4.9:1"
+      },
+      "gold": {
+        "hex": "#b2955e",
+        "tonalRamp": [
+          "#140c00",
+          "#362601",
+          "#62480c",
+          "#8c7039",
+          "#b79a63",
+          "#ddc08b",
+          "#f2dbb1",
+          "#feeccb"
+        ],
+        "usage": "Rules, dotted leaders, primary button fill, text selection, photo-card hairlines. Never a text ink on light grounds.",
+        "contrast": "forest-deep on gold 5.2:1; NOT a text ink on ivory (2.62:1)"
+      },
+      "gold-bright": {
+        "hex": "#d8bd88",
+        "tonalRamp": [
+          "#140c00",
+          "#362602",
+          "#614913",
+          "#8a713e",
+          "#b59b67",
+          "#dac18f",
+          "#f0dcb4",
+          "#ffecc9"
+        ],
+        "usage": "Accent text and focus rings on dark grounds: italic headline phrases, footer column labels, icons.",
+        "contrast": "6.93:1 on forest; 8.27:1 on forest-deep; 9.13:1 on forest-night"
+      },
+      "gold-ink": {
+        "hex": "#7d5f28",
+        "tonalRamp": [
+          "#150b00",
+          "#382500",
+          "#64470a",
+          "#8e6f39",
+          "#b99962",
+          "#dfbf8a",
+          "#f4dab1",
+          "#feecce"
+        ],
+        "usage": "Accent text on light grounds: italic headline phrases, menu group titles, package names, caption labels, icons.",
+        "contrast": "5.44:1 on ivory; 4.96:1 on cream"
+      },
+      "on-dark": {
+        "hex": "#f8f5ec",
+        "tonalRamp": [
+          "#0f0d08",
+          "#2b2922",
+          "#4f4d46",
+          "#77746c",
+          "#a19e96",
+          "#c7c4bc",
+          "#e0ded7",
+          "#f1eee7"
+        ],
+        "usage": "Primary text on forest grounds.",
+        "contrast": "11.55:1 on forest"
+      },
+      "on-dark-soft": {
+        "hex": "#cfd4c8",
+        "tonalRamp": [
+          "#0c0e08",
+          "#272a21",
+          "#4b4f45",
+          "#72766c",
+          "#9ca095",
+          "#c1c6bb",
+          "#dce0d7",
+          "#ecf0e6"
+        ],
+        "usage": "Supporting copy on forest grounds.",
+        "contrast": "8.34:1 on forest"
+      },
+      "on-dark-faint": {
+        "hex": "#b9c0b4",
+        "tonalRamp": [
+          "#0b0f08",
+          "#262b22",
+          "#494f45",
+          "#70776c",
+          "#9aa195",
+          "#c0c7bb",
+          "#dbe0d7",
+          "#ebf1e6"
+        ],
+        "usage": "Footer meta text on forest-night.",
+        "contrast": "8.9:1 on forest-night"
+      }
+    },
+    "typographyMeta": {
+      "display": "Hero h1 only, roman with the emphasised line in italic 400 gold-bright; mobile trim clamp(46px, 13vw, 64px).",
+      "headline": "Section h2 openers; closing band reaches clamp(44px, 6vw, 74px); exactly one italic emphasised phrase per heading (gold-ink on light, gold-bright on dark); text-wrap: balance.",
+      "title": "Full context scale (enumerated in DESIGN.md Typography): menu title clamp(42px, 5vw, 64px), openers clamp(38px, 4.4-4.8vw, 56-60px), branch names 27-44px, gallery head clamp(28px, 3vw, 38px), panel titles clamp(26px, 2.6vw, 34px), dialog title 26px/22px, package prices 34px/31px, rail heads clamp(24px, 2.4vw, 30px).",
+      "item": "Dish names and feast rows (Petrona 600, 18px); the single .script-note line is Petrona italic 400 21px.",
+      "body": "Running copy 15.5-16px, line-height 1.65-1.8; measures 44-46ch in editorial columns, 68ch max in the menu intro; text-wrap: pretty.",
+      "lead": "Hero supporting sentence (17px, 46ch; 15.5px at <=760px).",
+      "label": "Functional uppercase 11-12px, 0.12-0.16em, weight 600-700; gold-ink on light grounds, gold-bright on dark. 11px is the floor.",
+      "ui": "Buttons/tabs 13.5px 600; header CTA 13px; text links 13px/0.03em; nav links 14px/500.",
+      "price": "Menu and feast prices 15px 600 tabular-nums, nowrap, aligned by dotted leaders."
+    },
+    "shadows": [
+      {
+        "name": "paper",
+        "value": "0 1px 2px rgba(9, 26, 20, 0.2), 0 28px 60px -20px rgba(5, 20, 14, 0.6)",
+        "role": "menu paper card on forest"
+      },
+      {
+        "name": "story-photo",
+        "value": "0 1px 2px rgba(9, 26, 20, 0.12), 0 26px 50px -28px rgba(25, 57, 47, 0.55)",
+        "role": "framed table-setting photo"
+      },
+      {
+        "name": "slip",
+        "value": "0 1px 0 rgba(25, 57, 47, 0.05), 0 18px 34px -28px rgba(25, 57, 47, 0.5)",
+        "role": "package slips and feast card on cream"
+      },
+      {
+        "name": "popover",
+        "value": "0 20px 44px -16px rgba(9, 26, 20, 0.4)",
+        "role": "mobile navigation panel"
+      },
+      {
+        "name": "dialog",
+        "value": "0 34px 80px rgba(0, 0, 0, 0.5)",
+        "role": "printed-menu dialog over its blurred backdrop"
+      },
+      {
+        "name": "poster",
+        "value": "0 14px 32px rgba(0, 0, 0, 0.36)",
+        "role": "poster inside the dialog stage"
+      },
+      {
+        "name": "badge-lift",
+        "value": "drop-shadow(0 10px 16px rgba(9, 26, 20, 0.3)) / drop-shadow(0 10px 20px rgba(0, 0, 0, 0.35))",
+        "role": "story seal and closing badge"
+      }
+    ],
+    "motion": [
+      {
+        "property": "colour transitions",
+        "timing": "0.2s ease"
+      },
+      {
+        "property": "underline wipe, arrow/icon nudges",
+        "timing": "0.25-0.3s cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "property": "photo hover zoom (1.045)",
+        "timing": "0.6s cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "property": "anchor scrolling",
+        "timing": "native smooth scroll"
+      },
+      {
+        "property": "prefers-reduced-motion",
+        "timing": "all durations 0.01ms; smooth scroll off; hover zoom removed"
+      }
+    ],
+    "breakpoints": [
+      {
+        "width": "1120px",
+        "note": "side gutters tighten to 30px"
+      },
+      {
+        "width": "960px",
+        "note": "desktop nav collapses into the mobile menu; intro/celebration grids compress; branch feature stacks"
+      },
+      {
+        "width": "760px",
+        "note": "single-column sections, 68px header, mobile type scale, one-column menu rows, single-column package grid"
+      },
+      {
+        "width": "380px",
+        "note": "package price trims to 31px"
+      }
+    ],
+    "focus": "2px outline at 4px offset; brand-green #07693a on ivory/cream/sage; gold-bright #d8bd88 on forest/forest-deep/forest-night and inside the printed-menu dialog; menu tabs use an inset brand ring (offset -3px); the focusable menu panel uses offset 6px.",
+    "navigation": "Five routes ('/', '/our-story', '/menu', '/celebrations', '/find-us') share one sticky header and footer. Header links carry aria-current='page' on the active route (persistent gold underline, forest ink; mobile popover uses brand-green). Header CTA, hero link, package buttons and the closing link lead to /find-us. Footer: Explore column lists the four pages, Branches column links each branch's Google Maps entry, 'Back to top' targets body#top.",
+    "paperFrame": "The menu card carries a full inset 1px gold frame (rgba(178, 149, 94, 0.5)) 11px inside the sheet edge (6px at <=760px), radius var(--radius). A complete frame, never a one-sided bar."
+  },
+  "components": [
+    {
+      "name": "button-gold",
+      "description": "Primary action. Gold fill, forest-deep ink, 50px tall, arrow nudges 3px on hover.",
+      "html": "<a class=\"ds-btn ds-btn-gold\" href=\"/menu\">Read the menu <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 22px; border: 1px solid transparent; border-radius: 2px; font-family: 'Hanken Grotesk', 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; letter-spacing: 0.012em; line-height: 1; text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease; }\n.ds-btn svg { width: 16px; height: 16px; flex: none; transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); }\n.ds-btn:hover svg { transform: translateX(3px); }\n.ds-btn:focus-visible { outline: 2px solid #07693a; outline-offset: 4px; border-radius: 2px; }\n.ds-btn-gold { background: #b2955e; color: #132b22; }\n.ds-btn-gold:hover { background: #d8bd88; }"
+    },
+    {
+      "name": "button-green",
+      "description": "Secondary action on paper: forest fill, on-dark ink, hover brand-green.",
+      "html": "<a class=\"ds-btn ds-btn-green\" href=\"/celebrations\">See the packages <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 22px; border: 1px solid transparent; border-radius: 2px; font-family: 'Hanken Grotesk', 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; letter-spacing: 0.012em; line-height: 1; text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease; }\n.ds-btn svg { width: 16px; height: 16px; flex: none; transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); }\n.ds-btn:hover svg { transform: translateX(3px); }\n.ds-btn:focus-visible { outline: 2px solid #07693a; outline-offset: 4px; border-radius: 2px; }\n.ds-btn-green { background: #19392f; color: #f8f5ec; }\n.ds-btn-green:hover { background: #07693a; }"
+    },
+    {
+      "name": "button-outline",
+      "description": "Quiet action on paper: transparent with a hairline, fills forest on hover.",
+      "html": "<button class=\"ds-btn ds-btn-outline\" type=\"button\">View printed menu <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 22px; border: 1px solid transparent; border-radius: 2px; font-family: 'Hanken Grotesk', 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 600; letter-spacing: 0.012em; line-height: 1; text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease; }\n.ds-btn svg { width: 16px; height: 16px; flex: none; transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); }\n.ds-btn:hover svg { transform: translateX(3px); }\n.ds-btn:focus-visible { outline: 2px solid #07693a; outline-offset: 4px; border-radius: 2px; }\n.ds-btn-outline { background: transparent; border-color: rgba(25, 57, 47, 0.32); color: #19392f; }\n.ds-btn-outline:hover { background: #19392f; border-color: #19392f; color: #f8f5ec; }"
+    },
+    {
+      "name": "text-link",
+      "description": "Secondary path beside a primary button: gold underline 8px below, icon nudges on hover. Light variant for forest grounds.",
+      "html": "<a class=\"ds-text-link\" href=\"/our-story\">Read our story <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>\n<a class=\"ds-text-link ds-text-link-light\" href=\"/find-us\">Plan your visit <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>",
+      "css": ".ds-text-link { display: inline-flex; align-items: center; gap: 9px; padding-bottom: 8px; border-bottom: 1px solid #b2955e; color: #19392f; font-family: 'Hanken Grotesk', 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.03em; line-height: 1; text-decoration: none; transition: color 0.2s ease, border-color 0.2s ease; }\n.ds-text-link svg { width: 15px; height: 15px; transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); }\n.ds-text-link:hover { color: #07693a; border-color: #07693a; }\n.ds-text-link:hover svg { transform: translateX(3px); }\n.ds-text-link:focus-visible { outline: 2px solid #07693a; outline-offset: 4px; border-radius: 2px; }\n.ds-text-link-light { color: #f8f5ec; border-color: rgba(216, 189, 136, 0.7); }\n.ds-text-link-light:hover { color: #d8bd88; border-color: #d8bd88; }"
+    },
+    {
+      "name": "site-header",
+      "description": "Sticky ivory bar (84px desktop / 68px mobile): wordmark home, four page links with aria-current state, forest CTA to /find-us. Production uses the green wordmark image at 42px; the snippet shows a text lockup.",
+      "html": "<header class=\"ds-header\">\n  <span class=\"ds-brand\">Fermel's Cuisine</span>\n  <nav class=\"ds-nav\" aria-label=\"Main navigation\">\n    <a href=\"/our-story\">Our story</a>\n    <a href=\"/menu\" aria-current=\"page\">The menu</a>\n    <a href=\"/celebrations\">Celebrations</a>\n    <a href=\"/find-us\">Find us</a>\n  </nav>\n  <a class=\"ds-cta\" href=\"/find-us\">Find a branch <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>\n</header>",
+      "css": ".ds-header { display: flex; align-items: center; gap: 28px; height: 84px; padding: 0 44px; background: #f8f5ec; border-bottom: 1px solid rgba(25, 57, 47, 0.14); font-family: 'Hanken Grotesk', 'Segoe UI', Arial, sans-serif; }\n.ds-brand { font-family: 'Petrona', Georgia, serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em; color: #07693a; }\n.ds-nav { display: flex; gap: 34px; margin-left: auto; }\n.ds-nav a { position: relative; padding: 6px 0; color: #45614f; font-size: 14px; font-weight: 500; text-decoration: none; transition: color 0.2s ease; }\n.ds-nav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: #b2955e; transform: scaleX(0); transform-origin: left; transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); }\n.ds-nav a:hover { color: #19392f; }\n.ds-nav a:hover::after, .ds-nav a[aria-current='page']::after { transform: scaleX(1); }\n.ds-nav a:hover { color: #19392f; }\n.ds-nav a[aria-current='page'] { color: #19392f; }\n.ds-cta { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 2px; background: #19392f; color: #f8f5ec; font-size: 13px; font-weight: 600; letter-spacing: 0.015em; text-decoration: none; transition: background-color 0.2s ease; }\n.ds-cta svg { width: 15px; height: 15px; }\n.ds-cta:hover { background: #07693a; }\n.ds-header a:focus-visible { outline: 2px solid #07693a; outline-offset: 4px; border-radius: 2px; }"
+    },
+    {
+      "name": "paper-menu-card",
+      "description": "Signature. Ivory sheet with inset gold frame and paper shadow on a forest field: title with gold-ink italic, group label over a hairline, dotted-leader rows with tabular prices. Shown from the home teaser; /menu runs the full tabbed version.",
+      "html": "<div class=\"ds-paper\">\n  <div class=\"ds-paper-head\">\n    <div class=\"ds-paper-intro\">\n      <h2 class=\"ds-paper-title\">The <em>menu.</em></h2>\n      <p>Every dish with its price, ready to browse.</p>\n    </div>\n  </div>\n  <div class=\"ds-group\">\n    <div class=\"ds-group-head\"><h3 class=\"ds-group-title\">Our specialty</h3></div>\n    <ul class=\"ds-items\">\n      <li class=\"ds-item\">\n        <div class=\"ds-item-row\"><span class=\"ds-item-name\">Crispy Pata</span><span class=\"ds-leader\" aria-hidden=\"true\"></span><span class=\"ds-price\">₱750</span></div>\n        <p class=\"ds-item-note\">Good for 3-4 persons</p>\n      </li>\n      <li class=\"ds-item\">\n        <div class=\"ds-item-row\"><span class=\"ds-item-name\">Kare-Kare</span><span class=\"ds-leader\" aria-hidden=\"true\"></span><span class=\"ds-price\">₱450</span></div>\n      </li>\n    </ul>\n  </div>\n  <p class=\"ds-paper-note\">Prices are in Philippine pesos and may vary by branch.</p>\n</div>",
+      "css": ".ds-paper { position: relative; max-width: 560px; padding: clamp(30px, 4.2vw, 56px) clamp(24px, 4.6vw, 60px) clamp(30px, 4vw, 54px); border-radius: 3px; background: #f8f5ec; color: #19392f; font-family: 'Hanken Grotesk', 'Segoe UI', Arial, sans-serif; box-shadow: 0 1px 2px rgba(9, 26, 20, 0.2), 0 28px 60px -20px rgba(5, 20, 14, 0.6); }\n.ds-paper::before { content: ''; position: absolute; inset: 11px; border: 1px solid rgba(178, 149, 94, 0.5); border-radius: 2px; pointer-events: none; }\n.ds-paper-title { margin: 0; font-family: 'Petrona', Georgia, serif; font-size: clamp(42px, 5vw, 64px); font-weight: 500; letter-spacing: -0.03em; line-height: 1; }\n.ds-paper-title em { color: #7d5f28; font-style: italic; font-weight: 400; }\n.ds-paper-intro p { margin: 16px 0 0; max-width: 68ch; color: #45614f; font-size: 14.5px; line-height: 1.75; }\n.ds-group { margin-top: 26px; }\n.ds-group-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 4px; padding-bottom: 10px; border-bottom: 1px solid rgba(25, 57, 47, 0.32); }\n.ds-group-title { margin: 0; color: #7d5f28; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; line-height: 1.4; text-transform: uppercase; }\n.ds-items { margin: 0; padding: 0; list-style: none; }\n.ds-item { padding: 13px 0 12px; border-bottom: 1px solid rgba(25, 57, 47, 0.1); }\n.ds-item-row { display: flex; align-items: baseline; gap: 10px; }\n.ds-item-name { font-family: 'Petrona', Georgia, serif; font-size: 18px; font-weight: 600; letter-spacing: -0.005em; line-height: 1.3; }\n.ds-leader { flex: 1 1 18px; min-width: 14px; border-bottom: 1.5px dotted rgba(25, 57, 47, 0.36); transform: translateY(-4px); }\n.ds-price { font-size: 15px; font-variant-numeric: tabular-nums; font-weight: 600; line-height: 1.3; white-space: nowrap; }\n.ds-item-note { margin: 3px 0 0; color: #45614f; font-size: 12.5px; line-height: 1.5; }\n.ds-paper-note { margin: 22px 0 0; color: #45614f; font-size: 12.5px; line-height: 1.5; }"
+    },
+    {
+      "name": "feast-card",
+      "description": "Home-teaser form of the package slips: one ivory card on cream listing all six packages as dotted-leader rows; signature row's name in gold-ink.",
+      "html": "<div class=\"ds-feast\">\n  <div class=\"ds-feast-row\">\n    <div class=\"ds-feast-head\"><span class=\"ds-feast-name\">Package 1</span><span class=\"ds-leader\" aria-hidden=\"true\"></span><span class=\"ds-feast-price\">₱1,269</span></div>\n    <p class=\"ds-feast-serves\">Serves 3-4 pax</p>\n  </div>\n  <div class=\"ds-feast-row ds-feast-signature\">\n    <div class=\"ds-feast-head\"><span class=\"ds-feast-name\">Tantan's Pulutan Package</span><span class=\"ds-leader\" aria-hidden=\"true\"></span><span class=\"ds-feast-price\">₱1,699</span></div>\n    <p class=\"ds-feast-serves\">Serves 6-8 pax</p>\n  </div>\n</div>",
+      "css": ".ds-feast { border: 1px solid rgba(178, 149, 94, 0.55); border-radius: 3px; background: #f8f5ec; padding: 10px 28px; font-family: 'Hanken Grotesk', 'Segoe UI', Arial, sans-serif; color: #19392f; box-shadow: 0 1px 0 rgba(25, 57, 47, 0.05), 0 18px 34px -28px rgba(25, 57, 47, 0.5); }\n.ds-feast-row { padding: 14px 0 13px; border-bottom: 1px solid rgba(25, 57, 47, 0.1); }\n.ds-feast-row:last-child { border-bottom: 0; }\n.ds-feast-head { display: flex; align-items: baseline; gap: 10px; }\n.ds-feast-name { font-family: 'Petrona', Georgia, serif; font-size: 18px; font-weight: 600; letter-spacing: -0.005em; line-height: 1.3; }\n.ds-feast-signature .ds-feast-name { color: #7d5f28; }\n.ds-leader { flex: 1 1 18px; min-width: 14px; border-bottom: 1.5px dotted rgba(25, 57, 47, 0.36); transform: translateY(-4px); }\n.ds-feast-price { font-size: 15px; font-variant-numeric: tabular-nums; font-weight: 600; line-height: 1.3; white-space: nowrap; }\n.ds-feast-serves { margin: 3px 0 0; color: #45614f; font-size: 12.5px; line-height: 1.5; }"
+    },
+    {
+      "name": "package-slip",
+      "description": "Full /celebrations slip: 1px gold hairline, 3px radius, gold-ink name label, 34px Petrona price, dotted inclusions, green Freebie chip. A forest signature slip variant carries the Tantan's Pulutan Package.",
+      "html": "<article class=\"ds-slip\">\n  <div class=\"ds-slip-top\">\n    <h3 class=\"ds-slip-name\">Package 1</h3>\n    <p class=\"ds-slip-price\">₱1,269</p>\n  </div>\n  <p class=\"ds-slip-serves\">Serves 3-4 pax</p>\n  <ul class=\"ds-slip-list\">\n    <li>Special pancit (bihon &amp; canton w/ lechon kawali toppings)</li>\n    <li>Fried chicken</li>\n    <li>Kare-kare</li>\n    <li>Plain rice (3 cups)</li>\n  </ul>\n  <p class=\"ds-slip-freebie\"><span>Freebie</span> 1.5 Coke</p>\n</article>",
+      "css": ".ds-slip { display: flex; flex-direction: column; padding: 24px 24px 20px; border: 1px solid rgba(178, 149, 94, 0.55); border-radius: 3px; background: #f8f5ec; color: #19392f; font-family: 'Hanken Grotesk', 'Segoe UI', Arial, sans-serif; box-shadow: 0 1px 0 rgba(25, 57, 47, 0.05), 0 18px 34px -28px rgba(25, 57, 47, 0.5); }\n.ds-slip-top { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px 14px; }\n.ds-slip-name { margin: 0; color: #7d5f28; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; line-height: 1.5; text-transform: uppercase; }\n.ds-slip-price { margin: 0; font-family: 'Petrona', Georgia, serif; font-size: 34px; font-weight: 500; letter-spacing: -0.02em; line-height: 1; }\n.ds-slip-serves { margin: 6px 0 0; font-size: 13px; font-weight: 600; }\n.ds-slip-list { margin: 14px 0 0; padding: 14px 0 0; border-top: 1px solid rgba(25, 57, 47, 0.16); list-style: none; }\n.ds-slip-list li { position: relative; padding: 3px 0 3px 16px; color: #45614f; font-size: 14px; line-height: 1.6; }\n.ds-slip-list li::before { content: ''; position: absolute; left: 0; top: 11px; width: 5px; height: 5px; border-radius: 50%; background: #b2955e; }\n.ds-slip-freebie { margin: auto 0 0; padding-top: 18px; font-size: 13px; font-weight: 600; }\n.ds-slip-freebie span { display: inline-block; margin-right: 7px; padding: 4px 8px 3px; border-radius: 2px; background: #07693a; color: #fbe5cd; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; line-height: 1.3; text-transform: uppercase; }"
+    },
+    {
+      "name": "printed-menu-dialog",
+      "description": "Native modal <dialog> on /menu: forest panel with gold hairline over a blurred night backdrop, title + 'n / 9' caption, zoom toggle and close tool, 44px circular prev/next over the poster, nine 46x64 thumbnails with a gold-bright current ring.",
+      "html": "<dialog class=\"ds-dialog\" open aria-labelledby=\"ds-dialog-title\">\n  <div class=\"ds-dialog-inner\">\n    <div class=\"ds-dialog-head\">\n      <div>\n        <h2 class=\"ds-dialog-title\" id=\"ds-dialog-title\">Printed menu</h2>\n        <p class=\"ds-dialog-caption\">Specialties, appetizers &amp; soups · 1 / 9</p>\n      </div>\n      <div class=\"ds-dialog-actions\">\n        <button class=\"ds-tool\" type=\"button\" aria-pressed=\"false\" aria-label=\"Zoom in to read the fine print\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/><path d=\"M11 8v6\"/><path d=\"M8 11h6\"/></svg></button>\n        <button class=\"ds-tool ds-tool-close\" type=\"button\" aria-label=\"Close printed menu\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg></button>\n      </div>\n    </div>\n    <div class=\"ds-stage\">\n      <button class=\"ds-nav\" type=\"button\" aria-label=\"Previous page\">‹</button>\n      <div class=\"ds-poster\" role=\"img\" aria-label=\"Fermel's Cuisine printed menu, page 1 of 9\"></div>\n      <button class=\"ds-nav\" type=\"button\" aria-label=\"Next page\">›</button>\n    </div>\n    <div class=\"ds-thumbs\">\n      <button class=\"ds-thumb\" type=\"button\" aria-current=\"true\" aria-label=\"Page 1\"></button>\n      <button class=\"ds-thumb\" type=\"button\" aria-label=\"Page 2\"></button>\n      <button class=\"ds-thumb\" type=\"button\" aria-label=\"Page 3\"></button>\n    </div>\n  </div>\n</dialog>",
+      "css": ".ds-dialog { width: min(94vw, 700px); max-height: 94vh; padding: 0; border: 0; border-radius: 4px; background: transparent; color: #f8f5ec; font-family: 'Hanken Grotesk', 'Segoe UI', Arial, sans-serif; }\n.ds-dialog::backdrop { background: rgba(8, 23, 17, 0.84); backdrop-filter: blur(3px); }\n.ds-dialog-inner { border: 1px solid rgba(216, 189, 136, 0.36); border-radius: 4px; background: #19392f; padding: 22px 24px 18px; box-shadow: 0 34px 80px rgba(0, 0, 0, 0.5); }\n.ds-dialog-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }\n.ds-dialog-title { margin: 0; font-family: 'Petrona', Georgia, serif; font-size: 26px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; }\n.ds-dialog-caption { margin: 6px 0 0; color: #cfd4c8; font-size: 12.5px; letter-spacing: 0.04em; }\n.ds-dialog-actions { display: flex; gap: 8px; }\n.ds-tool { display: grid; place-items: center; width: 42px; height: 42px; padding: 0; border: 1px solid rgba(248, 245, 236, 0.2); border-radius: 2px; background: transparent; color: #f8f5ec; cursor: pointer; transition: background-color 0.2s ease, border-color 0.2s ease; }\n.ds-tool svg { width: 20px; height: 20px; }\n.ds-tool:hover { background: rgba(248, 245, 236, 0.1); }\n.ds-tool[aria-pressed='true'] { background: #b2955e; border-color: #b2955e; color: #132b22; }\n.ds-stage { position: relative; display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 16px; }\n.ds-nav { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid rgba(248, 245, 236, 0.2); border-radius: 50%; background: rgba(11, 30, 23, 0.72); color: #f8f5ec; font-size: 20px; cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease; }\n.ds-nav:hover { background: #b2955e; border-color: #b2955e; color: #132b22; }\n.ds-poster { width: min(100%, 340px); height: min(60vh, 420px); border-radius: 2px; background: #f8f5ec; box-shadow: 0 14px 32px rgba(0, 0, 0, 0.36); }\n.ds-thumbs { display: flex; gap: 8px; justify-content: center; margin-top: 16px; }\n.ds-thumb { width: 46px; height: 64px; padding: 0; overflow: hidden; border: 1px solid transparent; border-radius: 2px; background: #10251d; cursor: pointer; opacity: 0.6; transition: opacity 0.18s ease, border-color 0.18s ease; }\n.ds-thumb[aria-current='true'] { opacity: 1; border-color: #d8bd88; }\n.ds-dialog :focus-visible { outline: 2px solid #d8bd88; outline-offset: 4px; border-radius: 2px; }"
+    },
+    {
+      "name": "closing-band",
+      "description": "The page-ending invitation on forest-deep: 76px badge, centered Petrona headline with gold-bright italic, soft copy, light text link to /find-us. Appears on every page except /find-us itself.",
+      "html": "<section class=\"ds-closing\">\n  <div class=\"ds-badge\" aria-hidden=\"true\">F</div>\n  <h2 class=\"ds-closing-title\">Make it a meal<br />to <em>remember.</em></h2>\n  <p>Every gathering has a story. We can't wait to welcome you for yours.</p>\n  <a class=\"ds-text-link ds-text-link-light\" href=\"/find-us\">Plan your visit <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>\n</section>",
+      "css": ".ds-closing { display: flex; flex-direction: column; align-items: center; max-width: 760px; margin: 0 auto; padding: 82px 24px 92px; background: #132b22; color: #f8f5ec; text-align: center; font-family: 'Hanken Grotesk', 'Segoe UI', Arial, sans-serif; }\n.ds-badge { display: grid; place-items: center; width: 76px; height: 76px; margin-bottom: 24px; border-radius: 50%; border: 2px solid #d8bd88; background: #19392f; color: #d8bd88; font-family: 'Petrona', Georgia, serif; font-size: 30px; filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.35)); }\n.ds-closing-title { margin: 0; font-family: 'Petrona', Georgia, serif; font-size: clamp(44px, 6vw, 74px); font-weight: 500; letter-spacing: -0.03em; line-height: 1.02; }\n.ds-closing-title em { color: #d8bd88; font-style: italic; font-weight: 400; }\n.ds-closing p { margin: 20px 0 0; max-width: 44ch; color: #cfd4c8; font-size: 15.5px; line-height: 1.75; }\n.ds-closing .ds-text-link { margin-top: 28px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Filipino Table Set for a Crowd",
+    "overview": [
+      "The site is a deep forest-green dining room (#19392f) with a warm ivory paper menu (#f8f5ec) at its centre. It evolves the incumbent forest / ivory / gold editorial world around what is real: the green wordmark and two-faces badge, photographs of the Commonwealth Ave. branch, clean dish photos, and a menu transcribed dish-by-dish from the printed posters. The forest holds the atmosphere; the paper holds the facts.",
+      "Colour is carried by full-bleed fields rather than cards inside cards: ivory for everyday reading, deep forest for the hero and menu, darker forest pockets for the al-fresco split, cream for celebration packages, sage for the photo rail, and near-black forest for the closing invitation and footer. Gold appears as hairlines, dotted price leaders, italic headline phrases and the primary button fill — never as a body ink.",
+      "Typography pairs Petrona, a sturdy serif with true italics, against Hanken Grotesk for prices, labels and controls. Both are self-hosted variable WOFF2 faces. Square corners, 1px rules, an inset gold frame on the paper menu and real photographs in straight-edged plates complete the world."
+    ],
+    "keyCharacteristics": [
+      "Forest grounds (#19392f → #132b22 → #0f221b) alternating with ivory (#f8f5ec), cream (#f3ead8) and sage (#dce2d3) panels.",
+      "Ivory paper as the reading surface: the menu, the package slips and the branch feature are paper laid on a coloured field.",
+      "Gold used in three registers: `gold` for fills and rules, `gold-ink` for accent text on light grounds, `gold-bright` for accent text on dark grounds.",
+      "Petrona serif for voice (headlines, dish names, prices on slips); Hanken Grotesk for navigation, labels, buttons and numeric menu prices.",
+      "Square-first geometry: 2px controls, 3px cards, 4px dialog, hairline borders, dotted leaders.",
+      "Real photography only: brand assets, Commonwealth Ave. branch photos (badge cropped), client-supplied Batasan, Visayas Avenue and Camarin branch photos, unlabelled dish photos, printed menu posters."
+    ],
+    "rules": [
+      {
+        "name": "The Paper-on-Forest Rule",
+        "body": "Dense reading surfaces are ivory paper laid on a forest or cream field: the menu card on forest, the package slips on cream, the featured branch card on ivory. Never invert this — dark text needs paper, and gold hairlines belong on the paper's edge.",
+        "section": "Colors"
+      },
+      {
+        "name": "The Gold Is for Edges Rule",
+        "body": "Gold fill and gold rules are decoration and action; gold text is split by ground. On ivory, cream or sage, accent text is `gold-ink` (#7d5f28); on forest, forest-deep or forest-night, accent text is `gold-bright` (#d8bd88). `gold` (#b2955e) never sets running text on a light ground.",
+        "section": "Colors"
+      },
+      {
+        "name": "The Verified Contrast Rule",
+        "body": "Every ink/ground pair in the system is measured before it ships: body copy and labels at 4.5:1 or better, large display text and focus rings at 3:1 or better. `forest-soft` on dark or `gold` on light are refused substitutions, not \"close enough\".",
+        "section": "Colors"
+      },
+      {
+        "name": "The Roman Headline, Italic Heart Rule",
+        "body": "A headline opens in roman Petrona; only the emphasised phrase turns italic. Never set an entire heading italic, and never set a heading in the sans.",
+        "section": "Typography"
+      },
+      {
+        "name": "The Two-Voices Rule",
+        "body": "Petrona speaks (headlines, dish names, the single script line); Hanken Grotesk navigates and counts (nav, tabs, buttons, labels, prices, captions). Nothing swaps sides.",
+        "section": "Typography"
+      },
+      {
+        "name": "The 6-rem Ceiling Rule",
+        "body": "Display type never exceeds 6rem (96px) and tracking never goes below −0.04em; the hero tops out at 92px and −0.03em. Headlines carry `text-wrap: balance`, paragraphs `text-wrap: pretty`.",
+        "section": "Typography"
+      }
+    ],
+    "dos": [
+      "keep the paper-on-forest hierarchy: ivory reading surfaces on forest, cream or ivory fields, with forest ink at #19392f and `forest-soft` #45614f for secondary copy.",
+      "use Petrona for headings, dish names and prices on slips, and Hanken Grotesk for navigation, buttons, labels, captions and menu prices.",
+      "keep corners at 2px (controls), 3px (cards) or 4px (dialog), and divide with 1px hairlines or 1.5px dotted leaders.",
+      "set every menu price in tabular numerals with a dotted leader, and carry the \"may vary by branch\" note beside the menu intro and in the visit section.",
+      "use `brand-green` #07693a focus rings on ivory/cream/sage and `gold-bright` #d8bd88 focus rings on forest/near-black grounds, 2px at 4px offset.",
+      "mark dish photos as illustrative, never label a dish photo with a dish name, and keep the printed posters inside the lightbox only.",
+      "self-host fonts from `/fonts/` and optimised images from `/images/`, and keep provenance embedded (`scripts/embed-provenance.py`).",
+      "keep a branch path within one tap: header CTA, hero link, every package button and the closing link lead to `/find-us`."
+    ],
+    "donts": [
+      "invent phone numbers, opening hours, Facebook URLs, addresses or contacts for branches that lack them, dish descriptions, dish-to-photo mappings, or customer reviews. Unverified facts stay as honest pointers to Google Maps or \"ask your branch\".",
+      "set running text in `gold` #b2955e on ivory, cream or sage (2.62:1) — use `gold-ink` #7d5f28 or `forest-soft` #45614f.",
+      "use the red Love Blend shakes styling as a theme, the SOLVVE concept renders, the four branded promo posters, or the old generated PNGs and placeholder icons.",
+      "add kicker/eyebrow labels above headings, section numbers, icon+heading+text card grids, gradient text, glass decoration, one-sided accent bars, pill buttons or radii above 4px.",
+      "italicise an entire heading — only the emphasised phrase turns italic, in `gold-ink` on light grounds or `gold-bright` on dark.",
+      "exceed 6rem (96px) display type, drop tracking below −0.04em, or set functional uppercase text under 11px.",
+      "caption the glassy/generated past: every photograph on the page is either a real Fermel's Cuisine branch photo (Commonwealth Ave., Batasan, Visayas Avenue or Camarin), a real dish photo marked illustrative, or an approved brand asset."
+    ]
+  }
+}
