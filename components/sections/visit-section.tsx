@@ -64,7 +64,12 @@ export default function VisitSection({ headingTag = 'h2' }: { headingTag?: 'h1' 
             )}
             <BranchHeading>{branch.name}</BranchHeading>
             <p>{branch.note}</p>
-            <a href={branch.mapsUrl} target="_blank" rel="noreferrer">
+            <a
+              className="button button-green"
+              href={branch.mapsUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
               {branch.mapsLabel} <ArrowUpRight aria-hidden="true" />
             </a>
           </article>

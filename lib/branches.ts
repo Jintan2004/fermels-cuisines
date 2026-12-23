@@ -39,7 +39,7 @@ export const branches: Branch[] = [
   {
     slug: 'batasan',
     name: 'Batasan',
-    mapsLabel: 'View Batasan on Google Maps',
+    mapsLabel: 'Get directions to Batasan',
     mapsUrl: mapsSearch("Fermel's Cuisine Batasan"),
     note: 'Directions and current hours are on Google Maps.',
     photo: {
@@ -52,7 +52,7 @@ export const branches: Branch[] = [
   {
     slug: 'visayas-avenue',
     name: 'Visayas Avenue',
-    mapsLabel: 'View Visayas Avenue on Google Maps',
+    mapsLabel: 'Get directions to Visayas Avenue',
     mapsUrl: mapsSearch("Fermel's Cuisine Visayas Avenue"),
     note: 'Directions and current hours are on Google Maps.',
     photo: {
@@ -65,7 +65,7 @@ export const branches: Branch[] = [
   {
     slug: 'camarin',
     name: 'Camarin',
-    mapsLabel: 'View Camarin on Google Maps',
+    mapsLabel: 'Get directions to Camarin',
     mapsUrl: mapsSearch("Fermel's Cuisine Camarin, Caloocan"),
     note: 'Directions and current hours are on Google Maps.',
     photo: {
